@@ -1,0 +1,11 @@
+﻿id;id_cidade_origem;cidade_origem;estado_origem;latitude_origem;longitude_origem;cidade_proxima;estado_proxima;distancia_km;latitude;longitude
+0;0;São Paulo;SP;-23.55052;-46.633308;São Caetano do Sul;São Paulo;10.091369660852557;-23.6195923;-46.5688323
+1;0;São Paulo;SP;-23.55052;-46.633308;Guarulhos;São Paulo;14.161034278526463;-23.4675941;-46.5277704
+2;0;São Paulo;SP;-23.55052;-46.633308;Diadema;São Paulo;15.10158295429054;-23.6866428;-46.6246935
+3;0;São Paulo;SP;-23.55052;-46.633308;Santo André;São Paulo;15.66633978411315;-23.6533509;-46.5279039
+4;0;São Paulo;SP;-23.55052;-46.633308;Osasco;São Paulo;16.294095604034332;-23.5324859;-46.7916801
+5;1;Rio De Janeiro;RJ;-22.906847;-43.172896;Niterói;Rio de Janeiro;6.310693791807053;-22.8884;-43.1147
+6;1;Rio De Janeiro;RJ;-22.906847;-43.172896;Neves;Rio de Janeiro;10.536495633864826;-22.8536;-43.0878
+7;1;Rio De Janeiro;RJ;-22.906847;-43.172896;Duque de Caxias;Rio de Janeiro;19.139937604684516;-22.7896225;-43.309929
+8;1;Rio De Janeiro;RJ;-22.906847;-43.172896;São Gonçalo;Rio de Janeiro;20.48920606705362;-22.821635;-42.9956797
+9;1;Rio De Janeiro;RJ;-22.906847;-43.172896;Guia de Pacobaíba;Rio de Janeiro;21.422928696204053;-22.7134721;-43.1670781

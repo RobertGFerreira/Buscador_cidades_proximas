@@ -1,0 +1,9 @@
+# Core dependencies
+pandas>=1.3.0
+geopy>=2.2.0
+tqdm>=4.62.0
+numpy>=1.21.0
+
+# Optional dependencies for enhanced functionality
+requests>=2.25.0  # For HTTP requests handling
+urllib3>=1.26.0   # For connection pooling and retries
